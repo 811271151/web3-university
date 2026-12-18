@@ -1,0 +1,8 @@
+node_modules/
+dist/
+data/
+tmp/
+.env*
+*.log
+artifacts/
+public/assets/uploads/

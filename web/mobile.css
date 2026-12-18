@@ -1,0 +1,15 @@
+@media (max-width: 640px) {
+  .frame {
+    overflow-x: clip;
+  }
+
+  .frame > .rail {
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  .frame.drawer-open > .rail {
+    visibility: visible;
+    pointer-events: auto;
+  }
+}
